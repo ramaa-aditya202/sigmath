@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Sigmath Stage</title>
+  <link rel="stylesheet" href="./vendor/katex.min.css" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="stage">
+    <div id="scene-header">
+      <div id="scene-pill">Adegan 1</div>
+      <div id="scene-title">Siap Memutar</div>
+    </div>
+    <div id="workspace">
+      <div id="visual-zone">
+        <svg id="visual-svg" viewBox="0 0 600 300" preserveAspectRatio="xMidYMid meet"></svg>
+      </div>
+      <div id="equation-zone"></div>
+    </div>
+  </div>
+
+  <script src="./vendor/gsap.min.js"></script>
+  <script src="./vendor/katex.min.js"></script>
+  <script src="./math_expr.js"></script>
+  <script src="./sigmath_engine.js"></script>
+</body>
+</html>
